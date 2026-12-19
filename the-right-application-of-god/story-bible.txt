@@ -3,7 +3,7 @@ STORY BIBLE (paste this into any new chat to continue the story)
 
 FORMAT RULES
 - Serialized story, posted episode by episode on the Facebook mobile app.
-- Each episode is about 4000 words (roughly 22,000 to 25,000 characters). Facebook's post limit is commonly reported as 63,206 characters, so one episode fits in one post.
+- Each episode is 4000 to 6000 words (roughly 22,000 to 36,000 characters). Facebook's post limit is commonly reported as 63,206 characters, so one episode fits in one post.
 - Plain text only. No asterisks, no hash symbols, no markdown. Scene breaks are a blank line, then a line with three dashes, then a blank line.
 - Third person, rotating point of view (one main POV per scene). Occasional short first-person interludes (a diary entry, a testimony, a prayer) are allowed.
 - Each episode ends on a hook.
