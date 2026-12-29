@@ -19,10 +19,8 @@ EP_DIR = os.path.join(HERE, "episodes")
 SITE_TITLE = "The Right Application of God"
 TAGLINE = "Pray. Then do what is in your hand."
 BLURB = (
-    "A serialized campus drama about faith, sin, shame, grace and miracles. "
-    "When a pastor's daughter hides a secret behind prayer and fasting, "
-    "her friends, a counselor and a quiet young seer show her that God "
-    "expects us to act where we can, and to trust Him where we cannot."
+    "A serialized campus drama about faith, desire, visions and hard choices, "
+    "set at Unity University."
 )
 SEASON = "Season 1"
 SEASON_NAME = "The Locked Door"
@@ -114,6 +112,8 @@ def render_body(items):
     for kind, text in items:
         if kind == "scene":
             out.append('<div class="scene">* * *</div>')
+        elif kind == "p" and re.match(r"Part \d+: ", text):
+            out.append("<h3>" + html.escape(text) + "</h3>")
         elif kind == "p":
             out.append("<p>" + html.escape(text).replace("\n", "<br>") + "</p>")
         elif kind == "next":
@@ -149,7 +149,7 @@ def main():
 <h1>{SITE_TITLE}</h1>
 <p class="tag">{TAGLINE}</p>
 <p>{html.escape(BLURB)}</p>
-<p class="notice">Mature themes: this story deals frankly with sex, unwanted pregnancy, shame, addiction and death. Written for adult readers.</p>
+<p class="notice">Mature themes and sensual scenes. Written for adult readers.</p>
 <p><a class="btn" href="{first}">Start reading</a>
 <a class="btn alt" href="the-right-application-of-god-season-1.epub">Download eBook (EPUB)</a>
 <a class="btn alt" href="the-right-application-of-god-season-1.txt">Plain text</a></p>
