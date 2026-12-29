@@ -1,0 +1,27 @@
+{{TITLE}}
+STORY BIBLE (paste this into any new chat to continue the story)
+
+UPDATE RULE
+- This bible records RELEASED episodes only. No plans, outlines or facts from unreleased episodes.
+- Add each episode to the bible only after its final text is released.
+- Released so far: none.
+
+FORMAT RULES
+- (Fill in: audience, point of view, episode length, how episodes are divided, content limits, language and tone.)
+- Episode files live in books/<slug>/episodes/ and are named episode-NN-short-title.txt.
+- First line of each episode file is the book title. Second paragraph is "Episode N: Title". Parts are marked "Part N: Title". Scene breaks are a line with three dashes.
+
+CORE THEME
+(Fill in.)
+
+SETTING
+(Fill in.)
+
+CHARACTERS SO FAR
+(Fill in as characters appear in released episodes.)
+
+RELEASED EPISODES
+(One short summary per episode, added after release.)
+
+OPEN THREADS
+(Questions raised by released episodes only.)

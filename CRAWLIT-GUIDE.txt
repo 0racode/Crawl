@@ -1,0 +1,27 @@
+CRAWLIT GUIDE (paste this into a new chat, together with the book's story bible, to continue)
+
+WHAT THIS IS
+Crawlit is a library of serialized stories published as a website from the GitHub repo 0racode/Crawl. Each book has its own folder under books/ and its own story bible. The website is generated from the plain text episodes.
+
+RULES FOR EVERY BOOK
+- Each book keeps its own story bible at books/<slug>/story-bible.txt. Read it before writing anything. Follow its UPDATE RULE and FORMAT RULES. Different books can have different rules.
+- Episode files are plain text, named books/<slug>/episodes/episode-NN-short-title.txt.
+- Episode file layout: line 1 is the book title; then a blank line and "Episode N: Title"; then a line with three dashes; then the text. Parts are marked "Part N: Title" on their own line. Scene breaks are a line with three dashes. No asterisks or hash symbols.
+- Never mix books. Characters, facts and rules from one book must not leak into another.
+- Do not delete or rewrite released episodes unless the author asks.
+- The author decides when an episode is released. The bible is updated only after release.
+
+WORKFLOW
+1. Read the book's story bible.
+2. Write the episode with the author, in the format the bible specifies.
+3. When the author approves it, save it in books/<slug>/episodes/.
+4. Add the released episode to that book's story bible.
+5. Run: python3 tools/build_site.py
+6. Commit and push to main.
+
+NEW BOOK
+python3 tools/new_book.py the-slug "The Book Title" "Genre" "One line tagline"
+Then fill in book.json (blurb, notice, status, accent colour, seasons) and the story bible.
+
+BOOKS SO FAR
+- the-right-application-of-god
