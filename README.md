@@ -10,7 +10,7 @@ Live site (once GitHub Pages is on): https://0racode.github.io/Crawl/
   - books/<book-slug>/book.json : title, tagline, genre, blurb, content notice, status, seasons
   - books/<book-slug>/story-bible.txt : that book's story bible (released episodes only)
   - books/<book-slug>/episodes/ : episode-NN-short-title.txt, plain text
-- site.json : the site name, tagline and address
+- site.json : the site name, "by" credit, tagline, address and comment settings (comments use the Facebook Comments plugin; set comments.provider to "none" to hide them, and comments.app_id to a Facebook app ID to enable moderation)
 - tools/build_site.py : builds the website into docs/
 - tools/new_book.py : creates the folder for a new book
 - docs/ : the generated website (do not edit by hand; GitHub Pages serves this folder)

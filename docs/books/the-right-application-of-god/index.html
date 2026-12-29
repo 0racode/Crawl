@@ -44,12 +44,27 @@ ol.eps a,ul.books a{display:block;padding:.95rem 1rem;border:1px solid var(--rul
 .btn.alt{background:transparent;color:var(--accent);border:1px solid var(--accent)}
 footer{margin-top:3rem;padding-top:1.2rem;border-top:1px solid var(--rule);font:.85rem/1.5 system-ui,sans-serif;color:var(--muted)}
 .notice{font:.88rem/1.5 system-ui,sans-serif;color:var(--muted);border-left:3px solid var(--accent);padding:.2rem 0 .2rem .8rem;margin:1.5rem 0}
+.brand-lockup{display:inline-flex;align-items:baseline;gap:.55rem}
+.brand-lockup .by{font:italic 600 .95rem Georgia,serif;letter-spacing:.02em;text-transform:none;color:var(--accent)}
+.brand-lockup .by b{font-style:normal;font-variant:small-caps;letter-spacing:.14em;font-weight:700}
+.brand-lockup .dot{color:var(--rule)}
+.hero{text-align:center;padding:1.4rem 0 .4rem}
+.hero .byline{display:flex;align-items:center;justify-content:center;gap:.8rem;color:var(--accent);margin-bottom:.2rem}
+.hero .byline:before,.hero .byline:after{content:"";height:1px;width:2.6rem;background:linear-gradient(90deg,transparent,var(--accent))}
+.hero .byline:after{background:linear-gradient(270deg,transparent,var(--accent))}
+.hero .byline i{font:italic 1.15rem Georgia,serif}
+.hero .byline b{font:700 1.05rem Georgia,serif;font-variant:small-caps;letter-spacing:.28em;text-transform:none}
+.hero .word{font:700 3.3rem/1.05 Georgia,serif;letter-spacing:.04em;margin:.1rem 0;background:linear-gradient(180deg,var(--fg) 40%,var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .orn{color:var(--accent);letter-spacing:.7em;font-size:.8rem}
+.feedback{margin-top:3rem;padding-top:1.4rem;border-top:1px solid var(--rule)}
+.feedback h2{margin-top:0}
+.feedback .hint{font:.88rem/1.5 system-ui,sans-serif;color:var(--muted);margin:0 0 1rem}
 .cover{width:100%;max-width:18rem;border-radius:.6rem;display:block;margin:0 0 1.4rem}
 :root{--accent:#a8641a}</style>
 </head>
 <body>
 <div class="wrap">
-<header class="top"><a class="brand" href="../../index.html">Crawlit</a> &middot; <a href="../../books/the-right-application-of-god/index.html">The Right Application of God</a></header>
+<header class="top"><a class="brand brand-lockup" href="../../index.html"><span class="by">by <b>Oracle</b></span><span class="dot">|</span><span>Crawlit</span></a> &middot; <a href="../../books/the-right-application-of-god/index.html">The Right Application of God</a></header>
 
 <p class="kicker">Faith drama</p>
 <h1>The Right Application of God</h1>
@@ -57,13 +72,30 @@ footer{margin-top:3rem;padding-top:1.2rem;border-top:1px solid var(--rule);font:
 <p>A serialized campus drama about faith, desire, visions and hard choices, set at Unity University.</p>
 <p class="notice">Mature themes and sensual scenes. Written for adult readers.</p>
 <p><a class="btn" href="episodes/episode-01.html">Start reading</a>
-<a class="btn alt" href="the-right-application-of-god.epub">eBook (EPUB)</a>
-<a class="btn alt" href="the-right-application-of-god.txt">Plain text</a></p>
+<a class="btn alt" href="the-right-application-of-god.epub">eBook (EPUB)</a></p>
 <h2>Season 1: The Locked Door</h2>
 <ol class="eps">
 <li><a href="episodes/episode-01.html"><span class="n">Episode 1</span><span class="t">Fresher&#x27;s Night</span></a></li>
 </ol>
 
+<section class="feedback">
+<h2>Reader feedback</h2>
+<p class="hint">Tell the author what you think. Sign in with Facebook to comment. Please be kind.</p>
+<div id="fb-root"></div>
+<div class="fb-comments" data-width="100%" data-numposts="10" data-order-by="reverse_time"></div>
+<noscript><p class="hint">Turn on JavaScript to see and leave comments.</p></noscript>
+<script>
+(function(){
+  var el=document.querySelector('.fb-comments');
+  el.setAttribute('data-href', location.origin+location.pathname);
+  el.setAttribute('data-colorscheme', window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+  var s=document.createElement('script');
+  s.async=true; s.defer=true; s.crossOrigin='anonymous';
+  s.src='https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v19.0';
+  document.body.appendChild(s);
+})();
+</script>
+</section>
 <footer>Crawlit publishes works of fiction. Characters and events are imaginary.</footer>
 </div>
 </body>

@@ -21,6 +21,8 @@ OUT = os.path.join(ROOT, "docs")
 
 SITE = json.load(open(os.path.join(ROOT, "site.json"), encoding="utf-8"))
 SITE_NAME = SITE.get("name", "Crawlit")
+SITE_BY = SITE.get("by", "")
+COMMENTS = SITE.get("comments", {}) or {}
 
 CSS = """
 :root{--bg:#fbf8f1;--fg:#222;--muted:#6b6558;--accent:#a8641a;--rule:#d9d1bf;--card:#fff}
@@ -57,14 +59,58 @@ ol.eps a,ul.books a{display:block;padding:.95rem 1rem;border:1px solid var(--rul
 .btn.alt{background:transparent;color:var(--accent);border:1px solid var(--accent)}
 footer{margin-top:3rem;padding-top:1.2rem;border-top:1px solid var(--rule);font:.85rem/1.5 system-ui,sans-serif;color:var(--muted)}
 .notice{font:.88rem/1.5 system-ui,sans-serif;color:var(--muted);border-left:3px solid var(--accent);padding:.2rem 0 .2rem .8rem;margin:1.5rem 0}
+.brand-lockup{display:inline-flex;align-items:baseline;gap:.55rem}
+.brand-lockup .by{font:italic 600 .95rem Georgia,serif;letter-spacing:.02em;text-transform:none;color:var(--accent)}
+.brand-lockup .by b{font-style:normal;font-variant:small-caps;letter-spacing:.14em;font-weight:700}
+.brand-lockup .dot{color:var(--rule)}
+.hero{text-align:center;padding:1.4rem 0 .4rem}
+.hero .byline{display:flex;align-items:center;justify-content:center;gap:.8rem;color:var(--accent);margin-bottom:.2rem}
+.hero .byline:before,.hero .byline:after{content:"";height:1px;width:2.6rem;background:linear-gradient(90deg,transparent,var(--accent))}
+.hero .byline:after{background:linear-gradient(270deg,transparent,var(--accent))}
+.hero .byline i{font:italic 1.15rem Georgia,serif}
+.hero .byline b{font:700 1.05rem Georgia,serif;font-variant:small-caps;letter-spacing:.28em;text-transform:none}
+.hero .word{font:700 3.3rem/1.05 Georgia,serif;letter-spacing:.04em;margin:.1rem 0;background:linear-gradient(180deg,var(--fg) 40%,var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .orn{color:var(--accent);letter-spacing:.7em;font-size:.8rem}
+.feedback{margin-top:3rem;padding-top:1.4rem;border-top:1px solid var(--rule)}
+.feedback h2{margin-top:0}
+.feedback .hint{font:.88rem/1.5 system-ui,sans-serif;color:var(--muted);margin:0 0 1rem}
 .cover{width:100%;max-width:18rem;border-radius:.6rem;display:block;margin:0 0 1.4rem}
 """
 
 
-def page(title, body, desc, rel, accent=None, crumbs="", image=None):
+def feedback_html():
+    """Reader comments. Uses the Facebook Comments plugin so readers can comment
+    with the Facebook account they already have. Turn off with comments.provider = "none"."""
+    if COMMENTS.get("provider", "facebook") != "facebook":
+        return ""
+    app = COMMENTS.get("app_id", "")
+    app_q = f"&appId={app}" if app else ""
+    return f"""<section class="feedback">
+<h2>Reader feedback</h2>
+<p class="hint">Tell the author what you think. Sign in with Facebook to comment. Please be kind.</p>
+<div id="fb-root"></div>
+<div class="fb-comments" data-width="100%" data-numposts="10" data-order-by="reverse_time"></div>
+<noscript><p class="hint">Turn on JavaScript to see and leave comments.</p></noscript>
+<script>
+(function(){{
+  var el=document.querySelector('.fb-comments');
+  el.setAttribute('data-href', location.origin+location.pathname);
+  el.setAttribute('data-colorscheme', window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+  var s=document.createElement('script');
+  s.async=true; s.defer=true; s.crossOrigin='anonymous';
+  s.src='https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v19.0{app_q}';
+  document.body.appendChild(s);
+}})();
+</script>
+</section>"""
+
+
+def page(title, body, desc, rel, accent=None, crumbs="", image=None, comments_on=False):
     style = CSS
     if accent:
         style += f":root{{--accent:{accent}}}"
+    by_html = (f'<span class="by">by <b>{html.escape(SITE_BY)}</b></span><span class="dot">|</span>' if SITE_BY else "")
+    fb = feedback_html() if comments_on else ""
     og_image = f'<meta property="og:image" content="{html.escape(image)}">\n' if image else ""
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -81,8 +127,9 @@ def page(title, body, desc, rel, accent=None, crumbs="", image=None):
 </head>
 <body>
 <div class="wrap">
-<header class="top"><a class="brand" href="{rel}index.html">{html.escape(SITE_NAME)}</a>{crumbs}</header>
+<header class="top"><a class="brand brand-lockup" href="{rel}index.html">{by_html}<span>{html.escape(SITE_NAME)}</span></a>{crumbs}</header>
 {body}
+{fb}
 <footer>{html.escape(SITE_NAME)} publishes works of fiction. Characters and events are imaginary.</footer>
 </div>
 </body>
@@ -196,12 +243,11 @@ def build_book(slug, book, eps):
 <p>{html.escape(book.get("blurb", ""))}</p>
 {notice}
 <p><a class="btn" href="{first}">Start reading</a>
-<a class="btn alt" href="{slug}.epub">eBook (EPUB)</a>
-<a class="btn alt" href="{slug}.txt">Plain text</a></p>
+<a class="btn alt" href="{slug}.epub">eBook (EPUB)</a></p>
 {chr(10).join(lists)}
 """
     open(os.path.join(bdir, "index.html"), "w", encoding="utf-8").write(
-        page(f"{title} | {SITE_NAME}", body, book.get("blurb", ""), "../../", accent, crumb("../../"), image)
+        page(f"{title} | {SITE_NAME}", body, book.get("blurb", ""), "../../", accent, crumb("../../"), image, comments_on=True)
     )
 
     # episode pages
@@ -221,7 +267,7 @@ def build_book(slug, book, eps):
         )
         desc = f"Episode {num}: {name}. {title}."
         open(os.path.join(bdir, "episodes", f"episode-{num:02d}.html"), "w", encoding="utf-8").write(
-            page(f"Episode {num}: {name} | {title}", body, desc, "../../../", accent, crumb("../../../"), image)
+            page(f"Episode {num}: {name} | {title}", body, desc, "../../../", accent, crumb("../../../"), image, comments_on=True)
         )
 
     # combined plain text and EPUB
@@ -241,7 +287,6 @@ def build_book(slug, book, eps):
                 txt.append(text + "\n")
                 md.append(text.replace("\n", "  \n") + "\n")
         txt.append("\n")
-    open(os.path.join(bdir, f"{slug}.txt"), "w", encoding="utf-8").write("\n".join(txt))
     md_path = f"/tmp/crawlit-{slug}.md"
     open(md_path, "w", encoding="utf-8").write("\n".join(md))
     try:
@@ -286,9 +331,12 @@ def main():
         )
 
     body = f"""
-<p class="kicker">Library</p>
-<h1>{html.escape(SITE_NAME)}</h1>
+<div class="hero">
+{('<div class="byline"><i>by</i><b>' + html.escape(SITE_BY) + '</b></div>') if SITE_BY else ''}
+<div class="word">{html.escape(SITE_NAME)}</div>
+<div class="orn">&#9670; &#9670; &#9670;</div>
 <p class="tag">{html.escape(SITE.get("tagline", ""))}</p>
+</div>
 <ul class="books">
 {chr(10).join(cards)}
 </ul>
