@@ -1,73 +1,49 @@
 THE RIGHT APPLICATION OF GOD
 STORY BIBLE (paste this into any new chat to continue the story)
 
+UPDATE RULE
+- This bible records RELEASED episodes only. No plans, outlines or facts from unreleased episodes.
+- Workflow for each episode: discuss what is wrong and what to add, write it, produce a LaTeX PDF, then the final MD files (part A and part B). When the final MD files are made, add that episode to this bible.
+- Released so far: Episode 1.
+
 FORMAT RULES
-- Serialized story, posted episode by episode on the Facebook mobile app.
-- Each episode is 4000 to 6000 words (roughly 22,000 to 36,000 characters). Facebook's post limit is commonly reported as 63,206 characters, so one episode fits in one post.
-- Plain text only. No asterisks, no hash symbols, no markdown. Scene breaks are a blank line, then a line with three dashes, then a blank line.
-- Third person, rotating point of view (one main POV per scene). Occasional short first-person interludes (a diary entry, a testimony, a prayer) are allowed.
+- Serialized story for adult readers, posted episode by episode. All characters are adults (18 and over).
+- Each episode is in four titled parts. MD files: A holds Parts 1 and 2, B holds Parts 3 and 4, each under 20,000 characters.
+- Plain text inside the MD files. No asterisks or bold. Scene breaks are a line with three dashes.
+- Love scenes are sensual and intense, not graphic.
+- Third person, rotating point of view (one main POV per scene).
 - Each episode ends on a hook.
-- All characters are adults (18 and over). Sex and its consequences are treated frankly and honestly, but not as graphic erotica. The focus is emotion, choice, shame and consequence.
-- Language: English with natural Nigerian campus flavor (Pidgin in dialogue where it fits).
+- Dramatic, supernatural events (visions, signs, spiritual attack).
+- Language: English with natural Nigerian campus flavor.
 
 CORE THEME
-People often run to a spiritual solution when the real need is a practical step they are able to take. Praying a pregnancy away, fasting instead of studying, hiding instead of confessing. The story separates two kinds of problems:
-1. In your hand problems: pregnancy, exams, debt, lies, bad choices. God expects action, honesty, repentance, counsel and work.
-2. Beyond your hand problems: terminal illness, paralysis, impossible situations. Only God can fix these. Here the miracles happen. (In weakness His strength is made perfect. 2 Corinthians 12:9)
-Guiding line (spoken by Dr. Bello): "Pray, then do what is in your hand. God does what is beyond your hand."
-Scripture should counsel and restore, not scare. Grace and truth together.
-
-ELEMENTS TO INCLUDE
-- Healing miracles in the name of Jesus
-- Visions, trances, revelation, prophecy (some true, some false or misused, so readers see the difference)
-- Restoration and salvation of people going astray, through the Word and scriptural counseling
-- A large, realistic cast
-- A university setting with relationships and sex issues, including unwanted pregnancy
+Pray, then do what is in your hand. God does what is beyond your hand.
 
 SETTING
-Unity University (fictional federal university in Nigeria). Hostels (Block C girls, Block F boys), the Faith Chapel fellowship, lecture halls, the medical center, Mama Put canteen, the football field, off-campus lodges. The setting can expand when the story needs it: home villages, a church in the city, a hospital, a motor park.
+Unity University (fictional federal university in Nigeria): Block C (girls), Block F (boys), the Faith Chapel Fellowship in the old lecture theatre, the quad behind the chapel, off-campus lodges.
 
-MAIN CAST
-Adaeze Okafor, 19, 200 level, pastor's daughter, pregnant. Hides it and fasts for it to disappear.
-Tobi Adeyemi, 21, charming fellowship drummer, Adaeze's boyfriend. Runs when things get real.
-Chidi Nwosu, 19, Adaeze's roommate. Skeptic and truth-teller.
-Dr. Bello (Mrs. Folasade Bello), lecturer and Christian counselor. Restores people with Scripture.
-Pastor Emmanuel Eze, campus fellowship chaplain.
-Sister Grace Ibe, prayer warrior with real visions who misuses prophecy, then learns humility.
-Kelechi Obi, 20, entangled with a sugar daddy to pay school fees.
-Uche Madu, 22, member of a campus confraternity (cult). Eventually saved.
-Halima Bako, 20, Muslim nursing student, Adaeze's practical and loyal friend.
-Femi Johnson, 21, student with kidney failure. The healing miracle.
-Dayo Alabi, 20, secretly addicted to pornography. Quiet restoration arc.
-Ifeanyi Mgbeke, 19, 100 level fresher, from a traditional (pagan) home. His father is the priest of a village shrine and expects Ifeanyi to inherit it. He has had visions since childhood. His family called it an ancestral calling. On campus he meets Jesus and slowly learns the visions come from God. He is quiet, humble, unsure of himself. His visions are short, accurate, costly, and match Scripture, in contrast to Sister Grace. His family is loving and real, not a caricature. His father fears losing his son. (Samuel, Jeremiah: called young. 1 John 4:1: he must learn to test the spirits.)
-Mama Comfort Udoh, about 55, Block C hostel cleaner. Minor character. Wise and observant. Quietly notices Ifeanyi's gift and looks out for him.
-Prof. Adewale, bitter skeptic lecturer.
-Parents: Pastor and Mrs. Okafor (Adaeze's parents).
+CHARACTERS SO FAR
+- Ifeanyi Mgbeke, 19, Biochemistry fresher from Umuagu near Nsukka. Son of a shrine priest. Has visions. Began praying to Jesus six weeks before arriving. Room 214, Block F.
+- Mazi Mgbeke, his father, priest of the village shrine.
+- Dayo, Ifeanyi's roommate. Tired, secretive about his phone.
+- Adaeze Okafor, 19, only daughter of Pastor and Mrs. Okafor of Living Waters Gospel Assembly, Enugu. Sheltered. Sings. Block C.
+- Chidi Nwosu, Adaeze's roommate, from Aba, studies Law. Blunt and skeptical.
+- Halima, Room 108, Nursing, second year. Muslim, warm and practical.
+- Tobi Adeyemi, 21, final year Mechanical Engineering, fellowship drummer. His mother in Ibadan asks every Sunday if he is still walking with God.
+- Pastor Emmanuel Eze, fellowship chaplain, seminary friend of Adaeze's father.
+- Sister Grace Ibe, yellow gele, gives loud prophecies.
+- Dr. Folasade Bello, Faculty of Education lecturer and counselor. Room 12, door always open.
+- Femi Johnson, 21, Mass Communication. Swollen ankles, vomiting, hiding that a nurse mentioned dialysis.
+- Uche Madu, 22, Political Science. Has joined a confraternity.
+- Kelechi Obi. Her father died in March. School fees of 240,000 naira are due. "Uncle Fidelis", 52 and married, says he has sent money.
 
-SEASON 1 OUTLINE (about 10 episodes)
-1. Fresher's Night. Relationships begin, sin is normalized, introduce cast.
-2. Adaeze's period is late. She prays and tells no one.
-3. The test is positive. Tobi suggests an abortion. Sister Grace gives a wrong "prophecy."
-4. Chidi forces the truth out of her. The "do what is in your hand" lesson begins.
-5. Dr. Bello counsels her with Scripture. Adaeze must tell her parents.
-6. Femi collapses. Doctors give up. The fellowship prays through the night.
-7. A vision and a trance reveal hidden sin in the fellowship.
-8. Femi's healing in Jesus' name, a public miracle.
-9. Tobi is confronted, repents, and faces the consequences.
-10. Restoration and a new beginning. Hook for Season 2.
+EPISODE 1: FRESHER'S NIGHT
+Part 1, The Shrine Does Not Forget: At the shrine the fire turns white, the carved staff splits and a voice calls Ifeanyi's name. His father tells him to tell nobody. Ifeanyi arrives at Unity and meets Dayo. Adaeze takes her mother's call, meets Halima, then Chidi.
+Part 2, The Drummer of Zion: Tobi notices Adaeze at rehearsal and offers to look out for her "like a big brother". Femi faints in the registration queue. Uche is welcomed into the confraternity. Kelechi receives the message from Uncle Fidelis.
+Part 3, The Night the Drums Played Alone: Dr. Bello invites students to her office. Lightning kills the power, but Tobi's big drum keeps beating. Ifeanyi sees a black shape coil round Tobi and Adaeze, and hears that the door is not yet shut.
+Part 4, Rain: Caught in the rain, Adaeze and Tobi share a heated kiss at his lodge. Her mother's text arrives and Adaeze leaves. They did NOT sleep together. Tobi asks her to an extra rehearsal on Saturday. She lies to her mother for the first time. Ifeanyi dreams of a girl knocking on a locked door while another stands open, then finds his father's muddy footprints leading to his bed. His sister texts that their father is coming.
 
-LATER SEASONS (ideas)
-Season 2: Kelechi (money, sugar daddy, trust in God plus honest work).
-Season 3: Uche (cult, deliverance, salvation).
-Season 4: Dayo and the fellowship leaders (secret sin, restoration).
-
-KEY DECISIONS (agreed with the author)
-- Adaeze keeps the baby. She faces her parents, the school and the shame, with support from Dr. Bello and Chidi. Her hardship is not erased.
-- Tobi repents slowly and imperfectly, owns his responsibility, and pays a price. No quick fix.
-- Sister Grace's false prophecy in Episode 3 does real damage. The story shows how to test prophecy against Scripture (1 John 4:1). True prophecy (Ifeanyi) is placed beside false so readers see the difference.
-- Church tradition: Pentecostal/charismatic campus fellowship, balanced with strong Scripture grounding and sound counsel.
-- Halima remains Muslim and a respectful, loyal friend. No forced conversion arc. She witnesses events, asks honest questions, and her journey stays open.
-- Ending: open-ended. Each season resolves its main arc but leaves hooks for more.
-
-STATUS
-SEASON 1 COMPLETE (Episodes 1 to 10). Season 2 ideas: Kelechi (money, sugar daddy, restoration through counsel and honest work, the Hardship Fund) with Ifeanyi's father confrontation as a B-plot, Adaeze's pregnancy, Femi's testimony, Prof. Adewale's search for answers. Season 3: Uche and the confraternity. Season 4: Dayo, the fellowship leaders and secret sin.
+OPEN THREADS
+- Will Adaeze go to the Saturday rehearsal?
+- What is Ifeanyi's father coming to do?
+- Femi's health, Kelechi's fees, Uche's new brotherhood.
