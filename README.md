@@ -1,6 +1,6 @@
 # Crawlit
 
-Crawlit is a small reading site for serialized stories and books. Readers open one link, pick a book, and read it episode by episode on their phone. Facebook posts can just link to it.
+Crawlit is a small reading site for serialized stories and books. Readers open one link, pick a book, and read it episode by episode on their phone. Facebook posts can just link to it. Readers can rate stories, like episodes and leave comments (stored in Supabase).
 
 Live site (once GitHub Pages is on): https://0racode.github.io/Crawl/
 
@@ -10,7 +10,7 @@ Live site (once GitHub Pages is on): https://0racode.github.io/Crawl/
   - books/<book-slug>/book.json : title, tagline, genre, blurb, content notice, status, seasons
   - books/<book-slug>/story-bible.txt : that book's story bible (released episodes only)
   - books/<book-slug>/episodes/ : episode-NN-short-title.txt, plain text
-- site.json : the site name, "by" credit, tagline, address and comment settings (comments use the Facebook Comments plugin; set comments.provider to "none" to hide them, and comments.app_id to a Facebook app ID to enable moderation)
+- site.json : the site name, "by" credit, tagline, address and Supabase settings (the public URL and publishable key used for ratings and comments; tools/supabase-schema.sql rebuilds the database)
 - tools/build_site.py : builds the website into docs/
 - tools/new_book.py : creates the folder for a new book
 - docs/ : the generated website (do not edit by hand; GitHub Pages serves this folder)

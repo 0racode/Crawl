@@ -25,3 +25,14 @@ Then fill in book.json (blurb, notice, status, accent colour, seasons) and the s
 
 BOOKS SO FAR
 - the-right-application-of-god
+
+
+READER RATINGS AND COMMENTS (Supabase)
+
+Readers type a name, give 1 to 5 stars to a book, like an episode, and comment on a book or on one episode. Everything is saved in Supabase and shown to everyone. There are no accounts; a reader is remembered by their phone.
+
+When you add a new book: run tools/new_book.py. It prints one line of SQL. Paste it into the Supabase SQL editor and run it once. Until you do, ratings and comments for that book will say the book is unknown.
+
+To hide a bad comment: in Supabase, open the table crawlit.comments and set hidden to true on that row. Or ask me.
+
+tools/supabase-schema.sql contains the whole database setup in case it ever has to be rebuilt.

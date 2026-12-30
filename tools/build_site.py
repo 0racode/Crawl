@@ -22,18 +22,22 @@ OUT = os.path.join(ROOT, "docs")
 SITE = json.load(open(os.path.join(ROOT, "site.json"), encoding="utf-8"))
 SITE_NAME = SITE.get("name", "Crawlit")
 SITE_BY = SITE.get("by", "")
-COMMENTS = SITE.get("comments", {}) or {}
+SUPABASE = SITE.get("supabase", {}) or {}
 
 CSS = """
-:root{--bg:#fbf8f1;--fg:#222;--muted:#6b6558;--accent:#a8641a;--rule:#d9d1bf;--card:#fff}
-@media (prefers-color-scheme:dark){:root{--bg:#10131c;--fg:#e8e4d8;--muted:#9a9686;--accent:#f0b25a;--rule:#2b3042;--card:#171b27}}
+:root{--bg:#fbf8f1;--fg:#222;--muted:#6b6558;--accent:#a8641a;--rule:#d9d1bf;--card:#fff;--fs:1}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#10131c;--fg:#e8e4d8;--muted:#9a9686;--accent:#f0b25a;--rule:#2b3042;--card:#171b27}}
+:root[data-theme=dark]{--bg:#10131c;--fg:#e8e4d8;--muted:#9a9686;--accent:#f0b25a;--rule:#2b3042;--card:#171b27}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--fg);font-family:Georgia,'Times New Roman',serif;line-height:1.75;font-size:19px}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:Georgia,'Times New Roman',serif;line-height:1.75;font-size:calc(19px * var(--fs))}
 a{color:var(--accent)}
 .wrap{max-width:38rem;margin:0 auto;padding:1.25rem 1.15rem 4rem}
 header.top{font:600 .8rem/1.2 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:1rem 0;border-bottom:1px solid var(--rule);margin-bottom:2rem}
+header.top{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.4rem}
 header.top a{color:var(--muted);text-decoration:none}
+header.top .tools{display:flex;gap:.3rem}
+header.top .tools button{font:600 .8rem system-ui,sans-serif;background:var(--card);color:var(--fg);border:1px solid var(--rule);border-radius:.4rem;padding:.3rem .55rem;cursor:pointer}
 header.top .brand{color:var(--fg);font-weight:800}
 h1{font-size:2.1rem;line-height:1.2;margin:.2rem 0 .6rem;letter-spacing:.02em}
 h2{font-size:1.35rem;margin:2rem 0 .6rem}
@@ -71,46 +75,42 @@ footer{margin-top:3rem;padding-top:1.2rem;border-top:1px solid var(--rule);font:
 .hero .byline b{font:700 1.05rem Georgia,serif;font-variant:small-caps;letter-spacing:.28em;text-transform:none}
 .hero .word{font:700 3.3rem/1.05 Georgia,serif;letter-spacing:.04em;margin:.1rem 0;background:linear-gradient(180deg,var(--fg) 40%,var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero .orn{color:var(--accent);letter-spacing:.7em;font-size:.8rem}
-.feedback{margin-top:3rem;padding-top:1.4rem;border-top:1px solid var(--rule)}
-.feedback h2{margin-top:0}
-.feedback .hint{font:.88rem/1.5 system-ui,sans-serif;color:var(--muted);margin:0 0 1rem}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:10}
+.row{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0}
+.like,.share{font:600 .95rem system-ui,sans-serif;background:var(--card);color:var(--fg);border:1px solid var(--rule);border-radius:2rem;padding:.55rem 1.1rem;cursor:pointer}
+.like.on{color:#d1344b;border-color:#d1344b}
+.feedback{margin-top:2.6rem;padding-top:1.4rem;border-top:1px solid var(--rule)}
+.feedback h2,#rate h2{margin-top:0}
+.hint{font:.88rem/1.5 system-ui,sans-serif;color:var(--muted);margin:0 0 1rem}
+#rate{margin:2rem 0;padding:1.1rem;border:1px solid var(--rule);border-radius:.8rem;background:var(--card)}
+.rate-summary{font:600 1rem system-ui,sans-serif;margin:.2rem 0 .8rem}
+.star-row{display:flex;gap:.2rem;margin-bottom:.8rem}
+.star{font-size:2rem;line-height:1;background:none;border:0;color:var(--accent);cursor:pointer;padding:.1rem .2rem}
+input[type=text],textarea{width:100%;font:1rem system-ui,sans-serif;padding:.7rem .8rem;border:1px solid var(--rule);border-radius:.5rem;background:var(--bg);color:var(--fg);margin:0 0 .7rem}
+textarea{resize:vertical;min-height:6rem}
+.cm-form{margin:1rem 0}
+.cm-row{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.cm-count{font:.8rem system-ui,sans-serif;color:var(--muted)}
+.trap{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.form-msg{font:.9rem/1.4 system-ui,sans-serif;color:#c0392b;margin:.5rem 0 0}
+.form-msg.ok{color:#2e7d32}
+.cm{padding:.9rem 0;border-bottom:1px solid var(--rule)}
+.cm-head{font:.85rem system-ui,sans-serif;color:var(--muted);margin-bottom:.3rem}
+.cm-head strong{color:var(--fg)}
+.cm p{margin:0;white-space:pre-wrap;word-break:break-word;font-size:1rem}
+button.btn{border:0;cursor:pointer}
+button.btn.alt{border:1px solid var(--accent)}
+button[disabled]{opacity:.6}
 .cover{width:100%;max-width:18rem;border-radius:.6rem;display:block;margin:0 0 1.4rem}
 """
 
 
-def feedback_html():
-    """Reader comments. Uses the Facebook Comments plugin so readers can comment
-    with the Facebook account they already have. Turn off with comments.provider = "none"."""
-    if COMMENTS.get("provider", "facebook") != "facebook":
-        return ""
-    app = COMMENTS.get("app_id", "")
-    app_q = f"&appId={app}" if app else ""
-    return f"""<section class="feedback">
-<h2>Reader feedback</h2>
-<p class="hint">Tell the author what you think. Sign in with Facebook to comment. Please be kind.</p>
-<div id="fb-root"></div>
-<div class="fb-comments" data-width="100%" data-numposts="10" data-order-by="reverse_time"></div>
-<noscript><p class="hint">Turn on JavaScript to see and leave comments.</p></noscript>
-<script>
-(function(){{
-  var el=document.querySelector('.fb-comments');
-  el.setAttribute('data-href', location.origin+location.pathname);
-  el.setAttribute('data-colorscheme', window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
-  var s=document.createElement('script');
-  s.async=true; s.defer=true; s.crossOrigin='anonymous';
-  s.src='https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v19.0{app_q}';
-  document.body.appendChild(s);
-}})();
-</script>
-</section>"""
-
-
-def page(title, body, desc, rel, accent=None, crumbs="", image=None, comments_on=False):
+def page(title, body, desc, rel, accent=None, crumbs="", image=None, ctx=None, extra_top=""):
     style = CSS
     if accent:
         style += f":root{{--accent:{accent}}}"
     by_html = (f'<span class="by">by <b>{html.escape(SITE_BY)}</b></span><span class="dot">|</span>' if SITE_BY else "")
-    fb = feedback_html() if comments_on else ""
+    cfg = json.dumps(dict({"url": SUPABASE.get("url", ""), "key": SUPABASE.get("key", "")}, **(ctx or {})))
     og_image = f'<meta property="og:image" content="{html.escape(image)}">\n' if image else ""
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -123,15 +123,18 @@ def page(title, body, desc, rel, accent=None, crumbs="", image=None, comments_on
 <meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:type" content="article">
 {og_image}<meta name="theme-color" content="#10131c">
+<script>try{{var t=localStorage.getItem("crawlit_theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);var f=parseFloat(localStorage.getItem("crawlit_fs"));if(f)document.documentElement.style.setProperty("--fs",f)}}catch(e){{}}</script>
 <style>{style}</style>
 </head>
 <body>
 <div class="wrap">
-<header class="top"><a class="brand brand-lockup" href="{rel}index.html">{by_html}<span>{html.escape(SITE_NAME)}</span></a>{crumbs}</header>
+{extra_top}
+<header class="top"><span><a class="brand brand-lockup" href="{rel}index.html">{by_html}<span>{html.escape(SITE_NAME)}</span></a>{crumbs}</span><span class="tools"><button type="button" data-act="smaller" aria-label="Smaller text">A-</button><button type="button" data-act="bigger" aria-label="Bigger text">A+</button><button type="button" data-act="theme" aria-label="Switch light or dark">&#9680;</button></span></header>
 {body}
-{fb}
 <footer>{html.escape(SITE_NAME)} publishes works of fiction. Characters and events are imaginary.</footer>
 </div>
+<script>window.CRAWLIT={cfg};</script>
+<script src="{rel}crawlit.js" defer></script>
 </body>
 </html>
 """
@@ -226,7 +229,8 @@ def build_book(slug, book, eps):
             lists.append("<h2>Episodes</h2>")
         li = "\n".join(
             f'<li><a href="episodes/episode-{n:02d}.html"><span class="n">Episode {n}</span>'
-            f'<span class="t">{html.escape(nm)}</span></a></li>'
+            f'<span class="t">{html.escape(nm)}</span>'
+            f'<span class="m" data-ep-stats="{n}"></span></a></li>'
             for n, nm in rows
         )
         lists.append(f'<ol class="eps">\n{li}\n</ol>')
@@ -243,11 +247,15 @@ def build_book(slug, book, eps):
 <p>{html.escape(book.get("blurb", ""))}</p>
 {notice}
 <p><a class="btn" href="{first}">Start reading</a>
-<a class="btn alt" href="{slug}.epub">eBook (EPUB)</a></p>
+<a class="btn alt" id="continue" href="#" hidden>Continue</a>
+<a class="btn alt" href="{slug}.epub">eBook (EPUB)</a>
+<button type="button" class="btn alt" data-share>Share</button></p>
+<section id="rate"></section>
 {chr(10).join(lists)}
+<section class="feedback" id="comments"></section>
 """
     open(os.path.join(bdir, "index.html"), "w", encoding="utf-8").write(
-        page(f"{title} | {SITE_NAME}", body, book.get("blurb", ""), "../../", accent, crumb("../../"), image, comments_on=True)
+        page(f"{title} | {SITE_NAME}", body, book.get("blurb", ""), "../../", accent, crumb("../../"), image, ctx={"book": slug})
     )
 
     # episode pages
@@ -263,11 +271,16 @@ def build_book(slug, book, eps):
         label = (f"Season {s['number']} &middot; " if s else "") + f"Episode {num}"
         body = (
             f'<p class="kicker">{label}</p>\n<h2 class="ep">{html.escape(name)}</h2>\n'
-            f"{render_items(items)}\n{pager}"
+            f"{render_items(items)}\n"
+            '<div class="row"><button type="button" class="like" id="like" aria-pressed="false">&#9825; 0</button>'
+            '<button type="button" class="share" data-share>Share</button></div>\n'
+            f"{pager}\n"
+            '<section class="feedback" id="comments"></section>'
         )
         desc = f"Episode {num}: {name}. {title}."
         open(os.path.join(bdir, "episodes", f"episode-{num:02d}.html"), "w", encoding="utf-8").write(
-            page(f"Episode {num}: {name} | {title}", body, desc, "../../../", accent, crumb("../../../"), image, comments_on=True)
+            page(f"Episode {num}: {name} | {title}", body, desc, "../../../", accent, crumb("../../../"), image,
+                 ctx={"book": slug, "episode": num}, extra_top='<div id="progress"></div>')
         )
 
     # combined plain text and EPUB
@@ -303,6 +316,7 @@ def main():
         shutil.rmtree(OUT)
     os.makedirs(OUT)
     open(os.path.join(OUT, ".nojekyll"), "w").close()
+    shutil.copy(os.path.join(ROOT, "tools", "crawlit.js"), os.path.join(OUT, "crawlit.js"))
 
     cards = []
     built = 0
@@ -327,7 +341,8 @@ def main():
             f'<span class="n">{html.escape(book.get("genre", ""))}</span>'
             f'<span class="t">{html.escape(book["title"])}</span>'
             f'<span class="s">{html.escape(book.get("tagline", ""))}</span>'
-            f'<span class="m">{meta_line}</span></a></li>'
+            f'<span class="m">{meta_line}</span>'
+            f'<span class="m" data-book-rating="{slug}"></span></a></li>'
         )
 
     body = f"""

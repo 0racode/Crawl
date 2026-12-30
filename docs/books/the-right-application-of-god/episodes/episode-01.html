@@ -9,16 +9,21 @@
 <meta property="og:description" content="Episode 1: Fresher&#x27;s Night. The Right Application of God.">
 <meta property="og:type" content="article">
 <meta name="theme-color" content="#10131c">
+<script>try{var t=localStorage.getItem("crawlit_theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);var f=parseFloat(localStorage.getItem("crawlit_fs"));if(f)document.documentElement.style.setProperty("--fs",f)}catch(e){}</script>
 <style>
-:root{--bg:#fbf8f1;--fg:#222;--muted:#6b6558;--accent:#a8641a;--rule:#d9d1bf;--card:#fff}
-@media (prefers-color-scheme:dark){:root{--bg:#10131c;--fg:#e8e4d8;--muted:#9a9686;--accent:#f0b25a;--rule:#2b3042;--card:#171b27}}
+:root{--bg:#fbf8f1;--fg:#222;--muted:#6b6558;--accent:#a8641a;--rule:#d9d1bf;--card:#fff;--fs:1}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#10131c;--fg:#e8e4d8;--muted:#9a9686;--accent:#f0b25a;--rule:#2b3042;--card:#171b27}}
+:root[data-theme=dark]{--bg:#10131c;--fg:#e8e4d8;--muted:#9a9686;--accent:#f0b25a;--rule:#2b3042;--card:#171b27}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--fg);font-family:Georgia,'Times New Roman',serif;line-height:1.75;font-size:19px}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:Georgia,'Times New Roman',serif;line-height:1.75;font-size:calc(19px * var(--fs))}
 a{color:var(--accent)}
 .wrap{max-width:38rem;margin:0 auto;padding:1.25rem 1.15rem 4rem}
 header.top{font:600 .8rem/1.2 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:1rem 0;border-bottom:1px solid var(--rule);margin-bottom:2rem}
+header.top{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.4rem}
 header.top a{color:var(--muted);text-decoration:none}
+header.top .tools{display:flex;gap:.3rem}
+header.top .tools button{font:600 .8rem system-ui,sans-serif;background:var(--card);color:var(--fg);border:1px solid var(--rule);border-radius:.4rem;padding:.3rem .55rem;cursor:pointer}
 header.top .brand{color:var(--fg);font-weight:800}
 h1{font-size:2.1rem;line-height:1.2;margin:.2rem 0 .6rem;letter-spacing:.02em}
 h2{font-size:1.35rem;margin:2rem 0 .6rem}
@@ -56,15 +61,39 @@ footer{margin-top:3rem;padding-top:1.2rem;border-top:1px solid var(--rule);font:
 .hero .byline b{font:700 1.05rem Georgia,serif;font-variant:small-caps;letter-spacing:.28em;text-transform:none}
 .hero .word{font:700 3.3rem/1.05 Georgia,serif;letter-spacing:.04em;margin:.1rem 0;background:linear-gradient(180deg,var(--fg) 40%,var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero .orn{color:var(--accent);letter-spacing:.7em;font-size:.8rem}
-.feedback{margin-top:3rem;padding-top:1.4rem;border-top:1px solid var(--rule)}
-.feedback h2{margin-top:0}
-.feedback .hint{font:.88rem/1.5 system-ui,sans-serif;color:var(--muted);margin:0 0 1rem}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:10}
+.row{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0}
+.like,.share{font:600 .95rem system-ui,sans-serif;background:var(--card);color:var(--fg);border:1px solid var(--rule);border-radius:2rem;padding:.55rem 1.1rem;cursor:pointer}
+.like.on{color:#d1344b;border-color:#d1344b}
+.feedback{margin-top:2.6rem;padding-top:1.4rem;border-top:1px solid var(--rule)}
+.feedback h2,#rate h2{margin-top:0}
+.hint{font:.88rem/1.5 system-ui,sans-serif;color:var(--muted);margin:0 0 1rem}
+#rate{margin:2rem 0;padding:1.1rem;border:1px solid var(--rule);border-radius:.8rem;background:var(--card)}
+.rate-summary{font:600 1rem system-ui,sans-serif;margin:.2rem 0 .8rem}
+.star-row{display:flex;gap:.2rem;margin-bottom:.8rem}
+.star{font-size:2rem;line-height:1;background:none;border:0;color:var(--accent);cursor:pointer;padding:.1rem .2rem}
+input[type=text],textarea{width:100%;font:1rem system-ui,sans-serif;padding:.7rem .8rem;border:1px solid var(--rule);border-radius:.5rem;background:var(--bg);color:var(--fg);margin:0 0 .7rem}
+textarea{resize:vertical;min-height:6rem}
+.cm-form{margin:1rem 0}
+.cm-row{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.cm-count{font:.8rem system-ui,sans-serif;color:var(--muted)}
+.trap{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.form-msg{font:.9rem/1.4 system-ui,sans-serif;color:#c0392b;margin:.5rem 0 0}
+.form-msg.ok{color:#2e7d32}
+.cm{padding:.9rem 0;border-bottom:1px solid var(--rule)}
+.cm-head{font:.85rem system-ui,sans-serif;color:var(--muted);margin-bottom:.3rem}
+.cm-head strong{color:var(--fg)}
+.cm p{margin:0;white-space:pre-wrap;word-break:break-word;font-size:1rem}
+button.btn{border:0;cursor:pointer}
+button.btn.alt{border:1px solid var(--accent)}
+button[disabled]{opacity:.6}
 .cover{width:100%;max-width:18rem;border-radius:.6rem;display:block;margin:0 0 1.4rem}
 :root{--accent:#a8641a}</style>
 </head>
 <body>
 <div class="wrap">
-<header class="top"><a class="brand brand-lockup" href="../../../index.html"><span class="by">by <b>Oracle</b></span><span class="dot">|</span><span>Crawlit</span></a> &middot; <a href="../../../books/the-right-application-of-god/index.html">The Right Application of God</a></header>
+<div id="progress"></div>
+<header class="top"><span><a class="brand brand-lockup" href="../../../index.html"><span class="by">by <b>Oracle</b></span><span class="dot">|</span><span>Crawlit</span></a> &middot; <a href="../../../books/the-right-application-of-god/index.html">The Right Application of God</a></span><span class="tools"><button type="button" data-act="smaller" aria-label="Smaller text">A-</button><button type="button" data-act="bigger" aria-label="Bigger text">A+</button><button type="button" data-act="theme" aria-label="Switch light or dark">&#9680;</button></span></header>
 <p class="kicker">Season 1 &middot; Episode 1</p>
 <h2 class="ep">Fresher&#x27;s Night</h2>
 <h3>Part 1: The Shrine Does Not Forget</h3>
@@ -275,26 +304,12 @@ footer{margin-top:3rem;padding-top:1.2rem;border-top:1px solid var(--rule);font:
 <p>Across the quad, on the second floor of Block C, one window was still lit.</p>
 <div class="scene">* * *</div>
 <p class="next-note">To be continued in Episode 2</p>
+<div class="row"><button type="button" class="like" id="like" aria-pressed="false">&#9825; 0</button><button type="button" class="share" data-share>Share</button></div>
 <nav class="pager"><span></span><a href="../index.html">All episodes</a><span></span></nav>
-<section class="feedback">
-<h2>Reader feedback</h2>
-<p class="hint">Tell the author what you think. Sign in with Facebook to comment. Please be kind.</p>
-<div id="fb-root"></div>
-<div class="fb-comments" data-width="100%" data-numposts="10" data-order-by="reverse_time"></div>
-<noscript><p class="hint">Turn on JavaScript to see and leave comments.</p></noscript>
-<script>
-(function(){
-  var el=document.querySelector('.fb-comments');
-  el.setAttribute('data-href', location.origin+location.pathname);
-  el.setAttribute('data-colorscheme', window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
-  var s=document.createElement('script');
-  s.async=true; s.defer=true; s.crossOrigin='anonymous';
-  s.src='https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v19.0';
-  document.body.appendChild(s);
-})();
-</script>
-</section>
+<section class="feedback" id="comments"></section>
 <footer>Crawlit publishes works of fiction. Characters and events are imaginary.</footer>
 </div>
+<script>window.CRAWLIT={"url": "https://wyzswbklytklzbcmihsh.supabase.co", "key": "sb_publishable_E21JIx3tbNTX9K3bhR6Ieg_fZRL1xqj", "book": "the-right-application-of-god", "episode": 1};</script>
+<script src="../../../crawlit.js" defer></script>
 </body>
 </html>

@@ -3,8 +3,8 @@
   "tagline": "Serialized stories, one episode at a time.",
   "url": "https://0racode.github.io/Crawl/",
   "by": "Oracle",
-  "comments": {
-    "provider": "facebook",
-    "app_id": ""
+  "supabase": {
+    "url": "https://wyzswbklytklzbcmihsh.supabase.co",
+    "key": "sb_publishable_E21JIx3tbNTX9K3bhR6Ieg_fZRL1xqj"
   }
 }

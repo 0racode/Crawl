@@ -41,4 +41,8 @@ with open(os.path.join(book, "story-bible.txt"), "w", encoding="utf-8") as f:
     f.write(template.replace("{{TITLE}}", title.upper()))
 
 print(f"Created books/{slug}/ with book.json, story-bible.txt and an empty episodes folder.")
+print()
+print("Run this once in the Supabase SQL editor so ratings and comments work for this book:")
+print("  insert into crawlit.books (slug, title) values ('%s', '%s') on conflict (slug) do nothing;" % (slug, title.replace("'", "''")))
+print()
 print("Next: fill in blurb and notice in book.json, write the bible, then add episodes.")
