@@ -4,7 +4,7 @@ STORY BIBLE (paste this into any new chat to continue the story)
 UPDATE RULE
 - This bible records RELEASED episodes only. No plans, outlines or facts from unreleased episodes.
 - Workflow for each episode: discuss what is wrong and what to add, write it, produce a LaTeX PDF, then the final MD files (part A and part B). When the final MD files are made, add that episode to this bible.
-- Released so far: Episode 1.
+- Released so far: Episodes 1 and 2.
 
 FORMAT RULES
 - Serialized story for adult readers, posted episode by episode. All characters are adults (18 and over).
@@ -28,6 +28,7 @@ CHARACTERS SO FAR
 - Dayo, Ifeanyi's roommate. Tired, secretive about his phone.
 - Adaeze Okafor, 19, only daughter of Pastor and Mrs. Okafor of Living Waters Gospel Assembly, Enugu. Sheltered. Sings. Block C.
 - Chidi Nwosu, Adaeze's roommate, from Aba, studies Law. Blunt and skeptical.
+- Mama Comfort, Block C cleaner. Knows more than she is told.
 - Halima, Room 108, Nursing, second year. Muslim, warm and practical.
 - Tobi Adeyemi, 21, final year Mechanical Engineering, fellowship drummer. His mother in Ibadan asks every Sunday if he is still walking with God.
 - Pastor Emmanuel Eze, fellowship chaplain, seminary friend of Adaeze's father.
@@ -43,7 +44,14 @@ Part 2, The Drummer of Zion: Tobi notices Adaeze at rehearsal and offers to look
 Part 3, The Night the Drums Played Alone: Dr. Bello invites students to her office. Lightning kills the power, but Tobi's big drum keeps beating. Ifeanyi sees a black shape coil round Tobi and Adaeze, and hears that the door is not yet shut.
 Part 4, Rain: Caught in the rain, Adaeze and Tobi share a heated kiss at his lodge. Her mother's text arrives and Adaeze leaves. They did NOT sleep together. Tobi asks her to an extra rehearsal on Saturday. She lies to her mother for the first time. Ifeanyi dreams of a girl knocking on a locked door while another stands open, then finds his father's muddy footprints leading to his bed. His sister texts that their father is coming.
 
+EPISODE 2: THE DOORS
+Part 1, Extra Rehearsal: Adaeze lies to Chidi and goes. Tobi draws out her own song, and they talk late by phone. Halima persuades Femi to go to the clinic. Kelechi gets into Uncle Fidelis's car.
+Part 2, The Wrong Time: Ifeanyi resists a night attack in his father's voice. Against Mama Comfort's warning he tells Adaeze of his dream in the cafeteria, is mocked, and pushes her towards Tobi. Uche is cut at his initiation.
+Part 3, The Lie: Tobi gives Adaeze a red lipstick and takes her to the market. Chidi catches her lying and warns her about Ifeoma, a former choir girl. They quarrel. Adaeze is jealous of Ruth, who is engaged. She hides the truth from her mother. Tobi reads Ifeoma's last message, deletes it unanswered, promises God he will not touch Adaeze, then buys two candles.
+Part 4, The Night the Doors Opened: On the third Friday of the semester Adaeze and Tobi sleep together, by her clear consent, without protection. Every door in Block C flies open except Room 109, which holds Chidi inside. Adaeze finds Mama Comfort washing muddy footprints from outside it. The door opens at Adaeze's touch.
+
 OPEN THREADS
-- Will Adaeze go to the Saturday rehearsal?
-- What is Ifeanyi's father coming to do?
-- Femi's health, Kelechi's fees, Uche's new brotherhood.
+- What did Block C see, and what will Chidi believe now?
+- What happened to Ifeoma?
+- What is Ifeanyi's father doing?
+- Femi's health, Kelechi's money, Uche's brotherhood.
