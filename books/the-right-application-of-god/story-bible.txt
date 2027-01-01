@@ -4,7 +4,7 @@ STORY BIBLE (paste this into any new chat to continue the story)
 UPDATE RULE
 - This bible records RELEASED episodes only. No plans, outlines or facts from unreleased episodes.
 - Workflow for each episode: discuss what is wrong and what to add, write it, produce a LaTeX PDF, then the final MD files (part A and part B). When the final MD files are made, add that episode to this bible.
-- Released so far: Episodes 1, 2 and 3.
+- Released so far: Episodes 1, 2, 3 and 4.
 
 FORMAT RULES
 - Serialized story for adult readers, posted episode by episode. All characters are adults (18 and over).
@@ -36,6 +36,8 @@ CHARACTERS SO FAR
 - Dr. Nnamdi Okoro, 40, unmarried Philosophy lecturer, unbeliever. Grace's lover and the one person she cannot read.
 - Ifeoma Eze-Nwafor, former choir girl, sells phone accessories behind the motor park.
 - Dr. Folasade Bello, Faculty of Education lecturer and counselor. Room 12, door always open.
+- Chief Bassey, 56, married road contractor with political ambitions. Grace's lover and patron.
+- Mrs. Okafor, Adaeze's mother. Troubled by dreams about her daughter.
 - Femi Johnson, 21, Mass Communication. Swollen ankles, vomiting, hiding that a nurse mentioned dialysis.
 - Uche Madu, 22, Political Science. Has joined a confraternity.
 - Kelechi Obi. Her father died in March. School fees of 240,000 naira are due. "Uncle Fidelis", 52 and married, says he has sent money.
@@ -58,8 +60,14 @@ Part 2, The Gift and the Flesh: Grace gives true words at prayer meeting, then g
 Part 3, The Ninth Day: Adaeze and Tobi continue, then he cools. Chidi leaves her Ifeoma's address. Tobi paid 45,000 naira for Ifeoma's unsafe abortion and she still has an infection. Halima urges her to see a doctor. Adaeze ends things with Tobi. Tobi nearly confesses to his mother. Kelechi is caught in Fidelis's arrangement. Femi has end stage kidney failure; Halima starts a list for money.
 Part 4, Two Lines: In October Adaeze's period is late. Chidi cannot yet go with her. The test is positive. Grace, who was never given her number, texts: it is not what you think, come at five, tell nobody. Adaeze sets her alarm. Ifeanyi wakes in tears, seeing nothing.
 
+EPISODE 4: THERE IS NO CHILD
+Part 1, Five O'Clock: Grace sees that Adaeze is pregnant, is told to tell her the truth, and lies that it is a counterfeit. She orders a seven day fast, no clinic, tell nobody. Adaeze is flooded with relief. Ifeanyi, with only ordinary sight, sees her weakening.
+Part 2, The Patron: Grace sleeps with Chief Bassey and hints that she has a hold on Pastor Okafor's daughter. The voice warns her to end the girl's fast. She types the message, deletes it and takes the money.
+Part 3, Sixty Thousand: Adaeze tells Tobi. He comforts her, she nearly returns to him, then he offers a clinic for 60,000 naira. She asks if the door is yellow, and he cannot answer. She leaves.
+Part 4, The Box: Ifeanyi reports what he has seen to Dr. Bello. Ifeoma, in hospital, warns Adaeze not to do anything in the dark. On the seventh day Adaeze collapses. Ifeanyi calls from the corridor, Chidi crosses the line to help, finds the positive test and hides it in her own bag. Mrs. Okafor calls Chidi: she is at the gate.
+
 OPEN THREADS
-- Will Adaeze go to Grace at five?
-- Will Ifeanyi's sight return?
-- Will Ifeoma see a doctor?
-- Grace's lies, Femi's dialysis, Kelechi's money, Uche's brotherhood.
+- What will Chidi tell Adaeze's mother?
+- Are Adaeze and the baby safe after the fast?
+- Will Grace's lie be exposed?
+- Will Ifeanyi's sight return? Femi's dialysis, Kelechi's money, Uche's brotherhood.
