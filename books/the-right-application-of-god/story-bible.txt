@@ -3,7 +3,7 @@ STORY BIBLE (paste this into any new chat to continue the story)
 
 UPDATE RULE
 - This bible records RELEASED episodes only. No plans, outlines or facts from unreleased episodes.
-- Workflow for each episode: discuss what is wrong and what to add, write it, produce a LaTeX PDF, then the final MD files (part A and part B). When the final MD files are made, add that episode to this bible.
+- Workflow for each episode: discuss what is wrong and what to add, write it, produce a LaTeX PDF, then the final MD files (part A and part B). When the final MD files are made, add that episode to this bible and publish it on Crawlit straight away.
 - Released so far: Episodes 1, 2, 3 and 4.
 
 FORMAT RULES
