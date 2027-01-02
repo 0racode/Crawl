@@ -4,7 +4,7 @@ STORY BIBLE (paste this into any new chat to continue the story)
 UPDATE RULE
 - This bible records RELEASED episodes only. No plans, outlines or facts from unreleased episodes.
 - Workflow for each episode: discuss what is wrong and what to add, write it, produce a LaTeX PDF, then the final MD files (part A and part B). When the final MD files are made, add that episode to this bible and publish it on Crawlit straight away.
-- Released so far: Episodes 1, 2, 3 and 4.
+- Released so far: Episodes 1, 2, 3, 4 and 5.
 
 FORMAT RULES
 - Serialized story for adult readers, posted episode by episode. All characters are adults (18 and over).
@@ -38,6 +38,9 @@ CHARACTERS SO FAR
 - Dr. Folasade Bello, Faculty of Education lecturer and counselor. Room 12, door always open.
 - Chief Bassey, 56, married road contractor with political ambitions. Grace's lover and patron.
 - Mrs. Okafor, Adaeze's mother. Troubled by dreams about her daughter.
+- Evangelist Victor Balogun, 35, married visiting preacher. Lost a real gift years ago and now performs. Grace's lover.
+- Blessing, second year student cheated by Grace.
+- Dr. Amadi, clinic doctor.
 - Femi Johnson, 21, Mass Communication. Swollen ankles, vomiting, hiding that a nurse mentioned dialysis.
 - Uche Madu, 22, Political Science. Has joined a confraternity.
 - Kelechi Obi. Her father died in March. School fees of 240,000 naira are due. "Uncle Fidelis", 52 and married, says he has sent money.
@@ -66,8 +69,14 @@ Part 2, The Patron: Grace sleeps with Chief Bassey and hints that she has a hold
 Part 3, Sixty Thousand: Adaeze tells Tobi. He comforts her, she nearly returns to him, then he offers a clinic for 60,000 naira. She asks if the door is yellow, and he cannot answer. She leaves.
 Part 4, The Box: Ifeanyi reports what he has seen to Dr. Bello. Ifeoma, in hospital, warns Adaeze not to do anything in the dark. On the seventh day Adaeze collapses. Ifeanyi calls from the corridor, Chidi crosses the line to help, finds the positive test and hides it in her own bag. Mrs. Okafor calls Chidi: she is at the gate.
 
+EPISODE 5: AT THE GATE
+Part 1, At the Gate: Adaeze is carried to the clinic. Chidi meets Mrs. Okafor for the first time and does not reveal the pregnancy. Mazi Mgbeke arrives and offers Ifeanyi his sight back if he returns to the shrine. Ifeanyi refuses and stays blind. Mama Comfort gives the old man soup and a mat.
+Part 2, The Visiting Evangelist: Grace dislikes Victor, then is drawn to him. At Night of Fire a boy collapses and Victor's act fails; Grace secretly prays with him and the boy revives, which the hall credits to Victor. Victor admits he lost his gift. Grace asks for 200,000 naira and sleeps with him. He talks of using Adaeze, and of phoning her father. Blessing tells Chidi what Grace did, and Chidi writes it down.
+Part 3, Is There a Child: Chidi and Adaeze make peace. A scan shows a pregnancy of about seven weeks with a heartbeat. Grace says it became real because Adaeze told. Dr. Bello asks who told her not to eat, and Adaeze names Grace. Dr. Bello recognises Grace from years before.
+Part 4, Mummy: Adaeze tells her mother, who wants secrecy before the father's convention and hints that the pregnancy could be ended. Tobi runs to the clinic and turns back. Pastor Okafor knows only of the collapse from Pastor Emmanuel. He cannot come until Monday, and asks what Adaeze was praying about.
+
 OPEN THREADS
-- What will Chidi tell Adaeze's mother?
-- Are Adaeze and the baby safe after the fast?
-- Will Grace's lie be exposed?
-- Will Ifeanyi's sight return? Femi's dialysis, Kelechi's money, Uche's brotherhood.
+- What will Mrs. Okafor tell her husband, who arrives Monday?
+- What will Adaeze decide about the pregnancy?
+- Will Victor use what he knows? Will Chidi's notes expose Grace?
+- Mazi Mgbeke asks again tomorrow. Ifeanyi's sight, Femi's dialysis, Kelechi's money, Uche's brotherhood.
